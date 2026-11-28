@@ -82,6 +82,7 @@ class Controller extends BaseController
             'feedback_url',
             'formatted_address',
             'group',
+            'group_id',
             'group_notes',
             'latitude',
             'location',

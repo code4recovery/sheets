@@ -261,6 +261,7 @@ class AirtableController extends Controller
                 'latitude' => self::getValue($row, 'latitude'),
                 'longitude' => self::getValue($row, 'longitude'),
                 'url' => 'https://aasfmarin.org/find-a-meeting?meeting=' . self::getValue($row, 'slug'),
+                'group_id' => $gso_id,
             ], function ($value) {
                 return $value !== null;
             });
